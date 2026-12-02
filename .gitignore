@@ -1,0 +1,28 @@
+# Autosave files
+*.asv
+*.m~
+
+# Compiled MEX binaries
+*.mex*
+
+# Packaged apps and toolboxes
+*.mlappinstall
+*.mltbx
+
+# Deployable archives
+*.ctf
+
+# Generated help search folders
+helpsearch*/
+
+# Code generation folders
+slprj/
+sccprj/
+codegen/
+
+# Simulink cache files
+*.slxc
+
+# MATLAB Drive and buildtool files
+.MATLABDriveTag
+.buildtool/
